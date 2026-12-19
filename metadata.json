@@ -1,0 +1,6 @@
+{
+  "name": "ShiftShield",
+  "description": "Your Winter Shift Safety Agent — an installable, offline-first PWA powered by deterministic safety playbooks and consented buddy coordination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

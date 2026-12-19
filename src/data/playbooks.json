@@ -1,0 +1,139 @@
+[
+  {
+    "playbookId": "PB-CW-001",
+    "topic": "Layered Clothing and Extremity Protection",
+    "applicableSituation": "Workers starting or continuing an outdoor shift in cold weather, wind, or early-morning/night conditions.",
+    "recommendedActions": [
+      "Wear several layers of loose-fitting, lightweight warm clothing rather than a single tight heavy layer.",
+      "Protect heat-loss areas: cover your head, ears, neck, hands, and feet with a wool or insulated cap, muffler, gloves, and thick dry socks.",
+      "Use a wind-resistant outer layer when riding two-wheelers or standing in exposed streets and open sites.",
+      "Avoid tight footwear or tight sleeves that restrict blood circulation to fingers and toes."
+    ],
+    "warningSigns": [
+      "Persistent cold or stiffness in fingers, toes, ears, or nose.",
+      "Pale, waxy, or unusually numb skin on exposed areas."
+    ],
+    "escalationGuidance": "Pause outdoor work and move into a dry warm shelter to warm up gradually. If numbness or skin colour change does not resolve after warming gently, seek medical evaluation promptly.",
+    "officialSource": "National Disaster Management Authority (NDMA) — Cold Wave Do's & Don'ts",
+    "sourceUrl": "https://ndma.gov.in/Natural-Hazards/Cold-Wave",
+    "version": "1.0.0",
+    "lastReviewedDate": "2026-12-01"
+  },
+  {
+    "playbookId": "PB-CW-002",
+    "topic": "Wet Clothing and Damp Exposure",
+    "applicableSituation": "Worker reports rain, fog condensation, splash water, heavy sweat, or soaked gloves, socks, or outer layers.",
+    "recommendedActions": [
+      "Move out of wind and exposed cold air immediately when clothing becomes wet.",
+      "Remove and replace damp gloves, socks, caps, or inner layers with dry spares as soon as possible.",
+      "Do not continue extended outdoor duty in soaked cotton clothing, which draws heat rapidly from the body.",
+      "Dry skin gently before putting on dry insulating layers."
+    ],
+    "warningSigns": [
+      "Chills that worsen after stopping movement.",
+      "Uncontrolled shivering after getting wet."
+    ],
+    "escalationGuidance": "Notify your buddy or supervisor if you need to pause your shift to change into dry clothing. If shivering persists or you feel disoriented, move to shelter and seek urgent medical care or call 112.",
+    "officialSource": "National Disaster Management Authority (NDMA) — Cold Wave Do's & Don'ts",
+    "sourceUrl": "https://ndma.gov.in/Natural-Hazards/Cold-Wave",
+    "version": "1.0.0",
+    "lastReviewedDate": "2026-12-01"
+  },
+  {
+    "playbookId": "PB-CW-003",
+    "topic": "Warm Shelter Breaks and Hydration",
+    "applicableSituation": "Shifts longer than 2 hours outdoors or shifts where shelter access is limited or intermittent.",
+    "recommendedActions": [
+      "Schedule short, regular breaks inside an enclosed, draft-free warm space before feeling chilled.",
+      "Drink warm non-alcoholic fluids regularly (warm water, tea, or soup) to support hydration and comfort.",
+      "Avoid alcohol, as it increases heat loss from the body despite creating a brief sensation of warmth.",
+      "Eat warm, regular meals before and during long night or dawn shifts."
+    ],
+    "warningSigns": [
+      "Increasing fatigue or sluggishness during routine tasks.",
+      "Reduced concentration or shivering during short outdoor pauses."
+    ],
+    "escalationGuidance": "If no warm shelter is accessible nearby, identify the nearest safe indoor point (shop corridor, depot, transit hall, or community night shelter) and update your buddy before stepping away.",
+    "officialSource": "National Centre for Disease Control (NCDC) / MoHFW — Cold Wave Advisory",
+    "sourceUrl": "https://ncdc.mohfw.gov.in/",
+    "version": "1.0.0",
+    "lastReviewedDate": "2026-12-01"
+  },
+  {
+    "playbookId": "PB-CW-004",
+    "topic": "Concerning Cold-Stress Symptoms",
+    "applicableSituation": "Worker reports persistent shivering, numbness, tingling, dizziness, slurred speech, confusion, or severe drowsiness. Note: ShiftShield never diagnoses medical conditions.",
+    "recommendedActions": [
+      "Stop outdoor work immediately and move to the nearest warm, dry indoor area.",
+      "Do not massage or rub numb or cold-affected skin, and do not apply direct boiling water, open flame, or very hot pads.",
+      "Loosen tight clothing and cover the torso, head, and neck with dry blankets or warm dry layers.",
+      "Offer warm (not scalding) non-alcoholic drinks only if the person is fully alert and able to swallow safely."
+    ],
+    "warningSigns": [
+      "Persistent or uncontrollable shivering, or shivering that suddenly stops while still cold.",
+      "Numbness, loss of coordination, slurred speech, confusion, or extreme drowsiness.",
+      "Pale, grey, or bluish skin on fingers, toes, nose, or ears."
+    ],
+    "escalationGuidance": "ShiftShield does not diagnose hypothermia, frostbite, or any medical condition. For concerning symptoms, seek medical evaluation immediately. For severe or urgent symptoms (confusion, slurred speech, inability to warm up, loss of consciousness, or chest discomfort), call India's emergency number 112 right away and alert a nearby person or buddy.",
+    "officialSource": "NDMA Cold Wave Guidelines & Emergency Response Support System (112)",
+    "sourceUrl": "https://112.gov.in/",
+    "version": "1.0.0",
+    "lastReviewedDate": "2026-12-01"
+  },
+  {
+    "playbookId": "PB-CW-005",
+    "topic": "Night, Dawn, and Fog Visibility Safety",
+    "applicableSituation": "Outdoor delivery riders, sanitation crews, guards, or road-side construction workers operating between dusk and sunrise or in dense winter fog.",
+    "recommendedActions": [
+      "Wear high-visibility reflective strips or vests over outer winter jackets.",
+      "Verify front and rear lights before starting any road-side shift in fog or low light.",
+      "Reduce riding speed during low visibility and allow extra braking distance on damp or misty roads.",
+      "Keep a charged phone protected from cold inside an inner pocket so battery drain does not cut off check-ins."
+    ],
+    "warningSigns": [
+      "Difficulty judging distance in dense fog.",
+      "Rapid phone battery drop in cold air."
+    ],
+    "escalationGuidance": "If visibility drops too low to travel safely, pause in a well-lit safe area off the roadway and inform your buddy or supervisor when practical.",
+    "officialSource": "India Meteorological Department (IMD) — Cold Wave & Fog Advisories",
+    "sourceUrl": "https://mausam.imd.gov.in/",
+    "version": "1.0.0",
+    "lastReviewedDate": "2026-12-01"
+  },
+  {
+    "playbookId": "PB-CW-006",
+    "topic": "Indoor Ventilation and Heating Safety",
+    "applicableSituation": "Workers taking warming breaks inside guard cabins, small shelters, or temporary site rooms using heaters or braziers.",
+    "recommendedActions": [
+      "Ensure adequate ventilation when any fuel-based heater, coal brazier (angithi), or stove is used indoors.",
+      "Never sleep in a closed room with an unvented coal or charcoal fire burning.",
+      "Keep flammable coats, gloves, and bedding clear of electric room heaters."
+    ],
+    "warningSigns": [
+      "Sudden headache, nausea, dizziness, or drowsiness inside an enclosed heated room."
+    ],
+    "escalationGuidance": "Move immediately to fresh outdoor air (wearing dry warm layers), ventilate the space, and seek medical care or call 112 if dizziness or nausea persists.",
+    "officialSource": "National Disaster Management Authority (NDMA) — Cold Wave Safety Guidance",
+    "sourceUrl": "https://ndma.gov.in/Natural-Hazards/Cold-Wave",
+    "version": "1.0.0",
+    "lastReviewedDate": "2026-12-01"
+  },
+  {
+    "playbookId": "PB-CW-007",
+    "topic": "Staged Buddy Follow-Up for Missed Check-Ins",
+    "applicableSituation": "A scheduled shift check-in is overdue. A missed check-in is NOT automatically classified as an emergency.",
+    "recommendedActions": [
+      "Stage 1 (0–15 min overdue): Check whether the worker may be in a low-network zone or busy with active duty; do not panic.",
+      "Stage 2 (15–30 min overdue): Send a calm text or place a brief voice check-in call to the worker's preferred contact method.",
+      "Stage 3 (30+ min overdue): Contact the assigned shift supervisor or alternate consented contact to verify shift location without sharing private wellness answers."
+    ],
+    "warningSigns": [
+      "Repeated unanswered contact attempts combined with severe reported weather or earlier concern check-in."
+    ],
+    "escalationGuidance": "Only escalate to local emergency services (112) when there is a credible safety concern, confirmed distress report, or inability to verify a vulnerable worker's wellbeing through staged contact steps. Never share private worker answers beyond what the worker explicitly consented to share.",
+    "officialSource": "ShiftShield Deterministic Coordination Protocol (Aligned with NDMA Preparedness)",
+    "sourceUrl": "https://ndma.gov.in/Natural-Hazards/Cold-Wave",
+    "version": "1.0.0",
+    "lastReviewedDate": "2026-12-01"
+  }
+]

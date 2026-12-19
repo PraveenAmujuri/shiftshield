@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ShiftShield emblem">
+  <rect width="512" height="512" rx="96" fill="#132B4C" />
+  <path
+    d="M256 96L388 148v104c0 88-56 146-132 174-76-28-132-86-132-174V148L256 96z"
+    fill="none"
+    stroke="#F7F8FA"
+    stroke-width="26"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M256 164v168M188 248h136"
+    stroke="#E2E8F0"
+    stroke-width="24"
+    stroke-linecap="round"
+  />
+  <circle cx="256" cy="248" r="22" fill="#F59E0B" />
+</svg>
